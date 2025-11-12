@@ -1,53 +1,82 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        fieldset {
+            width: 700px;
+        }
+        .form-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .form-row p {
+            width: 150px;
+            margin: 0;
+            padding-right: 10px;
+        }
+        .form-row input {
+            width: 500px;
+            height: 20px;
+        }
+
+        
+        .button-row {
+            display: flex;
+            margin-left: 160px;
+            margin-top: 10px;
+        }
+        .button-row button {
+            margin-right: 10px;
+        }
+    </style>
 </head>
 <body>
-    <fieldset style="width: 700px;">
+    <fieldset>
         <legend>Form Registrasi Rekreasi Kuliner</legend>
-        <div style="display: flex;">
+        <div class="form-row">
             <p>Nama Tempat Wisata</p>
-            <input style="margin: 10px; margin-left: 50px; width: 400px;" type="text">
+            <input type="text">
         </div>
-        <div style="display: flex;">
+        <div class="form-row">
             <p>Jenis wisata</p>
-            <select style="margin: 10px; margin-left: 100px;" name="jenis wisata" id="jenis wisata">
+            <select name="jenis wisata" id="jenis wisata">
                 <option value="Kedai kopi">Kedai kopi</option>
             </select>
         </div>
-        <div style="display: flex;">
+        <div class="form-row">
             <p>Deskripsi Wisata</p>
-            <input style="margin: 10px; margin-left: 50px; width: 400px; height: 50px;" type="text">
+            <input style="height: 80px;" type="text">
         </div>
-        <div style="display: flex;">
+        <div class="form-row">
             <p>Kontak Person</p>
-            <input style="margin: 10px; margin-left: 50px;" type="text">
+            <input style="width: 250px;" type="text">
         </div>
-        <div style="display: flex;">
+        <div class="form-row">
             <p>No HP/Telpon</p>
-            <input style="margin: 10px; margin-left: 50px;" type="text">
+            <input style="width: 250px;" type="text">
         </div>
-        <div style="display: flex;">
+        <div class="form-row">
             <p>Email</p>
-            <input style="margin: 10px; margin-left: 100px;" type="text">
+            <input style="width: 250px;" type="text">
         </div>
-        <div style="display: flex;">
+        <div class="form-row">
             <p>Alamat Web</p>
-            <input style="margin: 10px; margin-left: 50px;" type="text">
+            <input style="width: 250px;" type="text">
         </div>
-        <div style="display: flex;">
+        <div class="form-row">
             <p>Alamat Lengkap</p>
-            <input style="margin: 10px; margin-left: 50px;" type="text">
+            <input type="text">
         </div>
-        <div style="display: flex;">
+        <div class="form-row">
             <p>Latitude,Longtitude</p>
-            <input style="margin: 10px; margin-left: 50px;" type="text">
+            <input style="width: 250px;" type="text">
         </div>
-        <div style="display: flex;">
-            <button style="margin-right: 10px;">Daftar</button>
+        <div class="button-row">
+            <button>Daftar</button>
             <button>Batal</button>
         </div>
     </fieldset>
